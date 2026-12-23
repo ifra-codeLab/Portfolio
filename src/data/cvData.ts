@@ -38,7 +38,7 @@ export interface StrengthItem {
   description: string;
 }
 
-export const CV_FILE_PATH = '/assets/aistudio/Ifra_WaqarCV_55645ea5.pdf';
+export const CV_FILE_PATH = './assets/aistudio/Ifra_WaqarCV_55645ea5.pdf';
 
 export const PROFILE = {
   name: 'Ifra Waqar',
