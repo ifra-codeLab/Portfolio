@@ -1,20 +1,17 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Ifra Waqar — Developer Portfolio
 
-# Run and deploy your AI Studio app
+Personal portfolio and CV web application built with React, TypeScript, and Vite, highlighting front-end and full-stack development work.
 
-This contains everything you need to run your app locally.
+## Highlights
+- Responsive multi-section layout (`Home`, `About`, `Skills`, `Experience`, `Contact`)
+- Centralized CV and profile data in `src/data/cvData.ts`
+- Downloadable resume PDF served from `public/`
 
-View your app in AI Studio: https://ai.studio/apps/f69ecaf6-e84f-48e8-ba68-3f87b7d79be1
+## Tech Stack
+- **Frontend:** React, TypeScript, Vite, CSS (`src/index.css`)
+- **Tooling:** Node.js, npm
 
 ## Run Locally
-
-**Prerequisites:**  Node.js
-
-
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
